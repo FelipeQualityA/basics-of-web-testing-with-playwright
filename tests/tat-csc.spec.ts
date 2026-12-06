@@ -31,7 +31,7 @@ test.describe('TAT CSC form', () => {
     await page.locator('textarea').fill('preciso resolver um problema')
     await page.getByRole('button', { name: 'Send' }).click()
 
-    await expect(page.locator('.error')).toBeVisible()
+    await expect(page.locator('.success')).toBeVisible()
     await expect(page.locator('.error')).toHaveText('Validate the required fields!')
   })
 })
